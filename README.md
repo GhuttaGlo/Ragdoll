@@ -3,6 +3,8 @@
 A GTA VI story-mode addon for manual ragdoll, ground movement, launch, and recovery control.
 
 **[Download Ragdoll v0.23.0](https://github.com/GhuttaGlo/Ragdoll/releases/download/v0.23.0/Ragdoll-0.23.0.zip)** · [Release notes](https://github.com/GhuttaGlo/Ragdoll/releases/tag/v0.23.0) · [Report a bug](https://github.com/GhuttaGlo/Ragdoll/issues/new)
+![Ragdoll Button Mod showcase with a character tumbling above the city at sunset](./upscaled.png)
+
 
 ## Compatibility
 
